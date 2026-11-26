@@ -1,6 +1,6 @@
-[![Amazon_scraper](https://github.com/oxylabs/how-to-scrape-amazon-product-data/blob/main/7-How-to-scrape-Amazon-product-data.png)](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=web_api_waitinglist&groupid=877) 
+[![Amazon_scraper](https://github.com/oxylabs/how-to-scrape-amazon-product-data/blob/main/7-How-to-scrape-Amazon-product-data.png)](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&utm_campaign=banner&groupid=877) 
 
-<a href="https://oxylabs.io"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
+<a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/YOUR-INVITE"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
@@ -449,7 +449,7 @@ It accepts any Amazon search or category URL, follows pagination up to `--max-pa
 
 ## An easier solution to extract Amazon data
 
-You can simplify the whole process with [Oxylabs Web API](https://oxylabs.io/products/web-api/scrape/ecommerce/amazon) (try it for free with $5 welcome credit). Each Amazon target has its own endpoint under `https://webapi.oxylabs.io/v1/scrape/amazon`, authenticated with a Bearer API key instead of the request headers and pagination logic above.
+You can simplify the whole process with [Oxylabs Web API](https://oxylabs.io/products/web-api/scrape/ecommerce/amazon?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877) (try it for free with $5 welcome credit). Each Amazon target has its own endpoint under `https://webapi.oxylabs.io/v1/scrape/amazon`, authenticated with a Bearer API key instead of the request headers and pagination logic above.
 
 | Endpoint | Description |
 | --- | --- |
@@ -555,7 +555,7 @@ Both the free script and Web API return the same kind of Amazon product data, so
 
 ## Why choose Oxylabs?
 
-- **Pay for results, not attempts:** Amazon requests start from $0.50 per 1,000 results ([see pricing](https://oxylabs.io/products/web-api/scrape/pricing)).
+- **Pay for results, not attempts:** Amazon requests start from $0.50 per 1,000 results ([see pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877)).
 - **Any Amazon marketplace:** get localized product data from any marketplace via the `domain` parameter, with prices reported in US dollars or the local currency.
 - **Built-in proxy management:** a rotating proxy pool, so you don't manage IPs or get blocked yourself.
 - **Access handled for you:** CAPTCHA handling, JavaScript rendering, and anti-bot fingerprinting are included.
@@ -582,12 +582,12 @@ Yes, the free script works on any Amazon domain – just pass that domain's URL.
 
 ## Learn more
 
-For a full blog-length walkthrough of everything in this guide, see [How to Web Scrape Product Data From Amazon: Python Guide](https://oxylabs.io/blog/how-to-scrape-amazon-product-data) on the Oxylabs blog. For the complete Web API reference – every Amazon endpoint, parameter, and more code examples – see the [Amazon Scraper](https://github.com/oxylabs/amazon-scraper) repository or the [Amazon API reference](https://developers.oxylabs.io/api-reference/dedicated-scrapers/commerce-scrapers#amazon).
+For a full blog-length walkthrough of everything in this guide, see [How to Web Scrape Product Data From Amazon: Python Guide](https://oxylabs.io/blog/how-to-scrape-amazon-product-data?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877) on the Oxylabs blog. For the complete Web API reference – every Amazon endpoint, parameter, and more code examples – see the [Amazon Scraper](https://github.com/oxylabs/amazon-scraper) repository or the [Amazon API reference](https://developers.oxylabs.io/api-reference/dedicated-scrapers/commerce-scrapers#amazon).
 
 ## Featured in Technical Communities
 
 This guide has been shared across developer communities:
-- [How to Web Scrape Product Data From Amazon: Python Guide](https://oxylabs.io/blog/how-to-scrape-amazon-product-data) – Oxylabs Blog
+- [How to Web Scrape Product Data From Amazon: Python Guide](https://oxylabs.io/blog/how-to-scrape-amazon-product-data?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877) – Oxylabs Blog
 - [How To Scrape Amazon Product Data Using Python](https://dev.to/oxylabs-io/how-to-scrape-amazon-product-data-using-python-2gj3) – DEV Community
 
 ## Contacts
