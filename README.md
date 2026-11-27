@@ -1,7 +1,7 @@
 [![Amazon_scraper](https://github.com/oxylabs/how-to-scrape-amazon-product-data/blob/main/7-How-to-scrape-Amazon-product-data.png)](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&utm_campaign=banner&groupid=877) 
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-<a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+<a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/YOUR-INVITE"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -539,7 +539,7 @@ response = requests.post(
 
 Note the optional parameter `domain`. Use this parameter to get Amazon data from any domain, such as amazon.co.uk. `autoselect_variant` follows the listing's default variant instead of returning the bare parent listing – useful when a parent ASIN returns no price.
 
-For the full parameter reference across all six endpoints, see the [Amazon Scraper](https://github.com/oxylabs/amazon-scraper) repository or the [Amazon API reference](https://developers.oxylabs.io/api-reference/dedicated-scrapers/commerce-scrapers#amazon).
+For the full parameter reference across all six endpoints, see the [Amazon Scraper](https://github.com/oxylabs/amazon-scraper) repository or the [Amazon API reference](https://developers.oxylabs.io/api-reference/dedicated-scrapers/commerce-scrapers?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877#amazon).
 
 Looking to scrape more other Amazon data? [Amazon ASIN Scraper](https://github.com/oxylabs/amazon-asin-scraper), [Handle Amazon CAPTCHA](https://github.com/oxylabs/how-to-handle-amazon-captcha), [How to Scrape Amazon Prices](https://github.com/oxylabs/how-to-scrape-amazon-prices), [Amazon Scraper (Web API overview)](https://github.com/oxylabs/amazon-scraper)
 
@@ -582,7 +582,7 @@ Yes, the free script works on any Amazon domain – just pass that domain's URL.
 
 ## Learn more
 
-For a full blog-length walkthrough of everything in this guide, see [How to Web Scrape Product Data From Amazon: Python Guide](https://oxylabs.io/blog/how-to-scrape-amazon-product-data?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877) on the Oxylabs blog. For the complete Web API reference – every Amazon endpoint, parameter, and more code examples – see the [Amazon Scraper](https://github.com/oxylabs/amazon-scraper) repository or the [Amazon API reference](https://developers.oxylabs.io/api-reference/dedicated-scrapers/commerce-scrapers#amazon).
+For a full blog-length walkthrough of everything in this guide, see [How to Web Scrape Product Data From Amazon: Python Guide](https://oxylabs.io/blog/how-to-scrape-amazon-product-data?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877) on the Oxylabs blog. For the complete Web API reference – every Amazon endpoint, parameter, and more code examples – see the [Amazon Scraper](https://github.com/oxylabs/amazon-scraper) repository or the [Amazon API reference](https://developers.oxylabs.io/api-reference/dedicated-scrapers/commerce-scrapers?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877#amazon).
 
 ## Featured in Technical Communities
 
