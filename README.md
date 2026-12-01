@@ -449,7 +449,7 @@ It accepts any Amazon search or category URL, follows pagination up to `--max-pa
 
 ## An easier solution to extract Amazon data
 
-You can simplify the whole process with [Oxylabs Web API](https://oxylabs.io/products/web-api/scrape/ecommerce/amazon?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877) (try it for free with $5 welcome credit). Each Amazon target has its own endpoint under `https://webapi.oxylabs.io/v1/scrape/amazon`, authenticated with a Bearer API key instead of the request headers and pagination logic above.
+You can simplify the whole process with [Oxylabs Web API](https://oxylabs.io/products/web-api/scrape/ecommerce/amazon?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment. Each Amazon target has its own endpoint under `https://webapi.oxylabs.io/v1/scrape/amazon`, authenticated with a Bearer API key instead of the request headers and pagination logic above.
 
 | Endpoint | Description |
 | --- | --- |
