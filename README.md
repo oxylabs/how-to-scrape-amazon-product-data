@@ -592,4 +592,4 @@ This guide has been shared across developer communities:
 
 ## Contacts
 
-If you have questions or need further help, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need further help, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-amazon-product-data&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise inquiries, contact your dedicated account manager.
