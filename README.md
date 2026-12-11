@@ -545,13 +545,17 @@ Looking to scrape more other Amazon data? [Amazon ASIN Scraper](https://github.c
 
 ## Practical use cases
 
+
 Both the free script and Web API return the same kind of Amazon product data, so they support the same workflows, from production dashboards to a class project on market trends:
 
-1. **Price and catalog monitoring** – track price, rating, sales rank, and availability changes for a list of ASINs or an entire product category (use the `/bestsellers` endpoint to pull rank directly).
-2. **Competitive intelligence** – compare product data across competing listings in the same category to benchmark pricing, positioning, and competitor strategies.
-3. **Market research** – scrape whole product categories to spot trends in pricing, ratings, and descriptions over time, useful for product research and validating new business ideas.
-4. **Catalog enrichment** – pull structured product data (title, price, image, description) into your own database, storefront, or Amazon product dataset for further analysis.
-5. **Brand protection** – monitor listings for unauthorized sellers and price violations across your supply chain.
+| Use case | What you collect |
+| --- | --- |
+| Price and catalog monitoring | Price, rating, sales rank and availability for a list of ASINs or a whole category — the `/bestsellers` endpoint returns rank directly |
+| Competitive intelligence | Product data across competing listings in one category, for benchmarking price and positioning |
+| Market research | Whole categories over time, where trends in pricing, ratings and descriptions show |
+| Catalog enrichment | Structured product data — title, price, image, description — for your own database or storefront |
+| Brand protection | Listings carrying your brand, which is how unauthorised sellers and price violations are found |
+| Review analysis | Rating and review text alongside the listing, as a measure of how a product performs |
 
 ## Why choose Oxylabs?
 
